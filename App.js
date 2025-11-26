@@ -13,22 +13,12 @@ ReactElement(Object=>HTML(Browser understands))
  *
   */ 
  import React from "react";
- import ReactDOM from "react-dom";
- const parent=React.createElement("div",{id:"parent"},
- [React.createElement("div",{id:"child"},
-        [React.createElement("h1",{},"Iam H1 Tag"),
-            React.createElement("h2",{},"Iam H2 Tag")]),
-            
-            React.createElement("div",{id:"child2"},
-        [React.createElement("h1",{},"Iam H1 Tag"),
-            React.createElement("h2",{},"Iam H2 Tag")])]
-    
-);
+ import ReactDOM from "react-dom/clinent";
+
+//React.createElement =>object =>HTML Element(render)
+ const heading = React.createElement("h1", {id:"heading"}, "Naaste React!");
  
- 
- 
- 
- //const heading=React.createElement("h1",{ id: "heading"},"Hello World from React!");
- console.log(parent);//object
-          const root=ReactDOM.createRoot(document.getElementById("root"));
-          root.render(parent);
+ const root= ReactDOM.creaateRoot(document.getElementById("root"));
+
+
+root.render("heading")
